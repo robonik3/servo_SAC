@@ -1,3 +1,16 @@
 secrets.py
 secrets.h
 __pycache__/
+*.pyc
+.vscode/
+
+# Arduino / PlatformIO build artifacts
+build/
+.pio/
+*.bin
+*.elf
+*.hex
+*.o
+
+# Windows
+Thumbs.db
