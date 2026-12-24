@@ -1,0 +1,4 @@
+secrets.py
+secrets.h
+__pycache__/
+*.py
