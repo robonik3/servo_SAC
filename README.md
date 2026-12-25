@@ -36,14 +36,14 @@ flowchart TB
 ```
 
 ## Hardware design
-Components:
-ESP32
-Breadboard
-SG90 Servo
-Laptop w/ USB-Mini
-5V Adapter
-Screw Terminal
-Jumper Wires
+### Components:
+- ESP32
+- Breadboard
+- SG90 Servo
+- Laptop w/ USB-Mini
+- 5V Adapter
+- Screw Terminal
+- Jumper Wires
 
 ![Secure Servo Access Controller KiCAD Schematic](Hardware/SAC_schematic/SAC_schematic.png)
 
