@@ -45,6 +45,8 @@ flowchart TB
 - Screw Terminal
 - Jumper Wires
 
+### KiCAD Circuit Schematic:
+
 ![Secure Servo Access Controller KiCAD Schematic](Hardware/SAC_schematic/SAC_schematic.png)
 
 I used a +5V adapter and screw terminal to power the servo as the ESP32’s +5V was not enough to move the servo. The ESP32 is powered through its USB-Mini connection with my computer. All components share a common ground, and the servo’s signal pin is connected directly to the servo without any relays to ensure reliability and compact design. All components are connected through a breadboard for my initial design, with plans to create a PCB using my schematic above. 
