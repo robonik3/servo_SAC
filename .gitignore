@@ -1,5 +1,5 @@
-secrets.py
-secrets.h
+project_secrets.py
+project_secrets.h
 __pycache__/
 *.pyc
 .vscode/
