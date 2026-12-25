@@ -13,4 +13,11 @@ build/
 *.o
 
 # Windows
-Thumbs.db
+Thumbs.
+
+# KiCad temporary and local files
+*.kicad_prl
+*-backups/
+.history/
+*.kicad_pcb
+*.lck
