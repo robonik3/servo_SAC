@@ -1,5 +1,4 @@
-# servo_SAC
-ESP32 Secure Access Servo Controller
+# ESP32 Secure Access Servo Controller
 
 ## Project overview
 The Secure ESP32 Servo Controller reads a servo control request sent by a Python client on a computer (also included in the repository) through WiFi. Both the client and the ESP32 combine their shared secret key with the Unix timestamp to create a hash using SHA-256. The ESP32 sets the servo to 90 degrees only if the hash it computes is identical to the JSON hash sent over the server by the Python client. 
@@ -29,9 +28,9 @@ flowchart TB
     C -->|"Valid Hash"| D
     C -->|"Invalid Hash"| E
     D --> F
-    E --> G["HTTP Error Response"]
+    E --> G["HTTP POST:<br/>INVALID_AUTHENTICATION_HASH"]
     F --> H["Servo moves to 90°<br/>for 3 seconds, then 0°"]
-    H --> I["HTTP Success Response"]
+    H --> I["HTTP POST:<br/>ACCESS_GRANTED"]
     G --> A
     I --> A
 ```
@@ -45,6 +44,8 @@ Laptop w/ USB-Mini
 5V Adapter
 Screw Terminal
 Jumper Wires
+
+![Secure Servo Access Controller KiCAD Schematic](Hardware/SAC_schematic/SAC_schematic.png)
 
 I used a +5V adapter and screw terminal to power the servo as the ESP32’s +5V was not enough to move the servo. The ESP32 is powered through its USB-Mini connection with my computer. All components share a common ground, and the servo’s signal pin is connected directly to the servo without any relays to ensure reliability and compact design. All components are connected through a breadboard for my initial design, with plans to create a PCB using my schematic above. 
 
