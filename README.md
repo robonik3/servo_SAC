@@ -1,5 +1,4 @@
-# servo_SAC
-ESP32 Secure Access Servo Controller
+# ESP32 Secure Access Servo Controller
 
 ## Project overview
 The Secure ESP32 Servo Controller reads a servo control request sent by a Python client on a computer (also included in the repository) through WiFi. Both the client and the ESP32 combine their shared secret key with the Unix timestamp to create a hash using SHA-256. The ESP32 sets the servo to 90 degrees only if the hash it computes is identical to the JSON hash sent over the server by the Python client. 
