@@ -2,10 +2,10 @@
 import requests
 import time
 import hashlib
-import secrets
+import project_secrets
 
-TARGET_IP = secrets.ESP32_IP # Your ESP32 IP address
-SECRET_KEY = secrets.TEXT_KEY #Secret key in secrets file
+TARGET_IP = project_secrets.ESP32_IP # Your ESP32 IP address
+SECRET_KEY = project_secrets.TEXT_KEY #Secret key in secrets file
 
 # 1. Capture the current timestamp
 timestamp = str(int(time.time()))
